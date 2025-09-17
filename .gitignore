@@ -1,0 +1,39 @@
+# зависимости node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# сборка
+dist/
+build/
+out/
+
+# логи
+*.log
+
+# временные файлы
+*.tmp
+*.temp
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ОС
+.DS_Store
+Thumbs.db
+
+# Webpack
+*.hot-update.js
+*.hot-update.json
+
+#_coverage
+coverage/
+
+# Системные файлы
+.DS_Store
+desktop.ini
